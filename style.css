@@ -1,0 +1,50 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #dfdfdf;
+}
+
+.dice-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dice {
+    width: 300px;
+    height: 300px;
+    background-image: url('IMG/d20-dado.png'); /* Substitua 'dado20lados.jpg' pela imagem do dado de 20 lados que você deseja usar */
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border: 2px solid #ffffff00;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0);
+}
+
+.number {
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0);
+    position: absolute;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border: 3px solid #000000;
+    border-radius: 5px;
+    background-color: #5a0ed3ad;
+    color: rgba(255, 255, 255, 0.932);
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d862ce;
+}
