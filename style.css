@@ -28,7 +28,7 @@ body {
 .number {
     font-size: 48px;
     font-weight: bold;
-    color: white;
+    color: rgb(29, 28, 28);
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0);
     position: absolute;
 }
